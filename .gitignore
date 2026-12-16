@@ -1,0 +1,12 @@
+# build artefacts
+*.o
+edl2d00
+edl2d00.exe
+
+# unpacked segments and generated output
+*.SEG1
+*.SEG2
+*.SEG3
+*.d00
+
+__pycache__/
